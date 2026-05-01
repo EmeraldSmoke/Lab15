@@ -1,0 +1,49 @@
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+.container {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  height: 100%;
+}
+
+.head {
+  position: sticky;
+  top: 0;
+  background: #ccc;
+  padding: 10px;
+}
+
+.head nav a {
+  margin-right: 15px;
+}
+
+.main {
+  display: grid;
+  grid-template-columns: 1fr 3fr 1fr;
+  border-top: 1px solid black;
+  border-bottom: 1px solid black;
+}
+
+.section {
+  border-right: 1px solid black;
+}
+
+.article {
+  border-right: 1px solid black;
+  padding: 10px;
+}
+
+.aside {
+  padding: 10px;
+}
+
+.footer {
+  position: sticky;
+  bottom: 0;
+  background: #ccc;
+  text-align: center;
+  padding: 10px;
+}
